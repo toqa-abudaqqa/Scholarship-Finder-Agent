@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .venv/scholarships.db
 logs/
+.venv/
+scholarships.db
