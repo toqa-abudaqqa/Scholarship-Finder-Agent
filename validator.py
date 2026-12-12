@@ -6,7 +6,7 @@
 import re
 import sqlite3
 
-import tools
+import tools.tools as tools
 from config import DB_PATH
 
 ID_RE = re.compile(r"\(#(\d+)\)")

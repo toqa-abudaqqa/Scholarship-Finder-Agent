@@ -1,13 +1,12 @@
-"""Test filter + search WITHOUT any AI.   Run:  python test_tools.py
+"""Test filter + search WITHOUT any AI.   Run:  python -m tests.test_tools
 The date is fixed so results never change."""
 from datetime import date
-
-import tools
+from tools import helpers
 from build_db import build
-from tools import filter_scholarships, search_text
+from tools.tools import filter_scholarships, search_text
 
 build()
-tools.TODAY = date(2026, 12, 6)
+helpers.TODAY = date(2026, 12, 6)
 ids = lambda r: {x["id"] for x in r["results"]}
 ALL = 100
 

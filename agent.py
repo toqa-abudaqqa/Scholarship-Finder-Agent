@@ -2,7 +2,8 @@
 import json
 import time
 
-import tools
+import tools.tools as tools
+from tools.helpers import today
 from config import LOG_DIR, MODEL, OPENROUTER_API_KEY, OPENROUTER_BASE_URL
 from validator import validate
 
@@ -123,7 +124,7 @@ class ScholarshipAgent:
         """One student message -> {"answer", "steps", "validation"}."""
         steps = []
         self._log("user", text=user_message)
-        system = SYSTEM_PROMPT.format(today=tools._today().isoformat()) + "\n" + self.memory.as_text()
+        system = SYSTEM_PROMPT.format(today=today().isoformat()) + "\n" + self.memory.as_text()
         messages = ([{"role": "system", "content": system}] + self.history
                     + [{"role": "user", "content": user_message}])
 

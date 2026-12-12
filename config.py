@@ -7,7 +7,8 @@ from dotenv import load_dotenv
 HERE = Path(__file__).resolve().parent          # the project folder, wherever you run from
 load_dotenv(HERE / ".env")
 
-CSV_PATH = HERE / "scholarships.csv"
+CSV_PATH = HERE / "data" / "scholarships.csv"
+print(CSV_PATH, CSV_PATH.exists())
 DB_PATH = HERE / "scholarships.db"
 LOG_DIR = HERE / "logs"
 

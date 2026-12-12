@@ -1,11 +1,11 @@
 """Test the agent loop and validator with a FAKE LLM (no API key, no cost).
-Run:  python test_agent.py"""
+Run:  python -m tests.test_agent"""
 import json
 import shutil
 from datetime import date
 from types import SimpleNamespace as NS
 
-import tools
+import tools.tools as tools
 from build_db import build
 from agent import ScholarshipAgent
 from config import LOG_DIR
